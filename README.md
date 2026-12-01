@@ -7,3 +7,6 @@ upgrading a single pack of instant noodles to `/output/entry.txt`
 (`MAKEFUN_OUTPUT_DIR` stands in for `/output` outside the grader).
 
 Run: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py`
+
+The generated `entry.txt` is 961 characters: one miso-butter chicken ramen
+recipe with exact amounts, timed steps, two variations and three tips.

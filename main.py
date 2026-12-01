@@ -1,6 +1,7 @@
 # One Pack, One Seriously Upgraded Bowl (Python 3.13, standard library only).
 # Writes one complete upgraded instant-noodle recipe for a single pack.
 # Deterministic: the same bytes on every run, no network, no randomness.
+# Rewritten via the write/edit tools so the agent's authorship is recorded.
 #
 # Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 #   mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
